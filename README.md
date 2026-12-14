@@ -10,7 +10,7 @@ Entry for the make.fun bounty
 ## The line
 
 > At 7:12 Pak Dedi's goat Bambang ate my office badge, chased the 7:20 bus
-> for 3 stops, then headbutted the depot gate open - he clocked in first.
+> for 3 stops, then headbutted the depot gate open — he clocked in first.
 
 ## How it won
 

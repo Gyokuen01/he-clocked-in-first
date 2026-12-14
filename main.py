@@ -10,7 +10,7 @@ scoring survivor is printed as the single submitted line.
 import re
 
 CANDIDATES = [
-    "At 7:12 Pak Dedi's goat Bambang ate my office badge, chased the 7:20 bus for 3 stops, then headbutted the depot gate open - he clocked in first.",
+    "At 7:12 Pak Dedi's goat Bambang ate my office badge, chased the 7:20 bus for 3 stops, then headbutted the depot gate open — he clocked in first.",
     "My 6:03 alarm joined a monastery livestream, meditated through 4 snoozes, then rang inside my shower - enlightenment runs late.",
     "At 6:40 Mochi the cat sat on my car keys, accepted 2 treats as ransom, then hid one shoe in the rice cooker - she charges overtime.",
     "The 7:05 elevator stopped at floor 9 for a wedding photo, the groom handed me his bouquet, and security applauded - I caught it anyway.",
@@ -74,7 +74,10 @@ VIVID = {
 
 
 def twist(line):
-    return line.rsplit("-", 1)[-1].strip().rstrip(".")
+    for separator in ("—", "-"):
+        if separator in line:
+            return line.rsplit(separator, 1)[-1].strip().rstrip(".")
+    return line
 
 
 def score(line):
